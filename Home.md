@@ -36,6 +36,8 @@ Welcome to the N-Body Simulation project! This simulation allows you to explore 
 
 - **Mouse Movement**: Move around the simulation area by dragging the mouse.
 
+- **Field visualization**: You can activate the visualization of the simulation's gravity or electromagnetic fields using the checkboxes
+
 ### Saving and Loading Presets
 
 - **Save Preset**: Click "Save Preset" to save the current simulation state. Enter a name for the preset, or leave it blank for a default name.
