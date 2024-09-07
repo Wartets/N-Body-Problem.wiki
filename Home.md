@@ -24,7 +24,7 @@ Welcome to the N-Body Simulation project! This simulation allows you to explore 
 
 - **Time Interval (`dt`)**: Adjust the time interval for simulation steps in the "Time Interval" input field. Smaller values make the simulation more realistic, but slow it down.
 
-- **Gravity and Electromagnetic Forces**: Toggle gravity and electromagnetic forces using the checkboxes under "Enable Gravity" and "Activate the electromagnetic force".
+- **Gravity and Electromagnetic Forces**: Toggle gravity and electromagnetic forces using the checkboxes under "Enable Gravity" and "Activate the electromagnetic force". Electromagnetic or gravitational fields can also be displayed in real time using the corresponding checkboxes.
 
 - **Collisions and Friction**: Enable or disable collision detection and friction using their respective checkboxes. The friction coefficient can be adjusted if friction is enabled.
 
@@ -32,11 +32,13 @@ Welcome to the N-Body Simulation project! This simulation allows you to explore 
 
 - **Reset View**: Click the "Reset View" button to reset the simulation view.
 
-- **Zoom**: Adjust the zoom level using the zoom buttons. You can zoom in or out by factors of 2 or 10 using the buttons in the controls or by scrolling the mouse over the simulation canvas.
+- **Zoom**: Adjust the zoom level using the zoom buttons. You can zoom in or out by factors of 2 or 10 using the buttons in the controls, or by scrolling the mouse over the simulation canvas. On cell phones, you can change the zoom using a pinch gesture.
 
 - **Mouse Movement**: Move around the simulation area by dragging the mouse.
 
 - **Field visualization**: You can activate the visualization of the simulation's gravity or electromagnetic fields using the checkboxes
+
+- **Help**: A small help button in the top right-hand corner of the canvas provides useful links to the website.
 
 ### Saving and Loading Presets
 
